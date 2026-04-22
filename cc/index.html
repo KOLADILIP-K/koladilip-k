@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CurrencyX - Premium Real-Time Exchange Rates</title>
+    <meta name="description" content="An enterprise-level currency converter instantly providing accurate global exchange rates based on financial open APIs.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for modern scalable icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <i class="fa-solid fa-earth-americas" style="color: var(--accent-green);"></i> CurrencyX
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#api">API Usage</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg-glow"></div>
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h1>Convert Currencies <br><span class="gradient-text">Instantly 💱</span></h1>
+                <p>Experience real-time, accurate exchange rates powered by an enterprise-grade API. Perfect for global transactions, automated SaaS tooling, and personal financial tracking.</p>
+                <a href="#features" class="btn-primary" style="display: inline-block; margin-top: 10px;">Explore Features</a>
+            </div>
+            
+            <!-- Converter Core Functionality -->
+            <div class="converter-wrap">
+                <div class="glass-card converter-box">
+                    <form id="converter-form">
+                        <div class="form-group">
+                            <label for="amount">Amount</label>
+                            <div class="input-container">
+                                <input type="number" id="amount" value="100.00" min="0" step="any" placeholder="Enter amount" required>
+                            </div>
+                        </div>
+
+                        <div class="currency-row form-group">
+                            <div class="input-wrap">
+                                <label for="from-currency">From</label>
+                                <div class="input-container">
+                                    <select id="from-currency">
+                                        <!-- Options populated via JS -->
+                                        <option value="USD">USD</option>
+                                    </select>
+                                    <i class="fa-solid fa-chevron-down select-icon"></i>
+                                </div>
+                            </div>
+
+                            <button type="button" class="swap-btn" id="swap-btn" aria-label="Swap currencies">
+                                <i class="fa-solid fa-right-left"></i>
+                            </button>
+
+                            <div class="input-wrap">
+                                <label for="to-currency">To</label>
+                                <div class="input-container">
+                                    <select id="to-currency">
+                                        <!-- Options populated via JS -->
+                                        <option value="INR">INR</option>
+                                    </select>
+                                    <i class="fa-solid fa-chevron-down select-icon"></i>
+                                </div>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn-primary convert-btn-wide" id="convert-btn">
+                            Fetch Conversion Result
+                        </button>
+                    </form>
+
+                    <!-- Dynamic Conversion Result -->
+                    <div class="result-box hidden" id="result-box">
+                        <div class="rate-text" id="rate-display">Fetching live rates...</div>
+                        <div class="final-result">
+                            <span id="converted-amount">0.00</span>
+                            <span class="currency-code" id="target-currency-code">---</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="section-padding">
+        <div class="container">
+            <div class="text-center">
+                <h2>Why Choose <span class="gradient-text">CurrencyX</span></h2>
+                <p class="section-subtitle">Our platform is heavily optimized to provide seamless internal logics and robust currency conversions for experts and everyday users alike.</p>
+            </div>
+            <div class="features-grid">
+                <div class="glass-card feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-bolt"></i></div>
+                    <h3>Real-Time Rates</h3>
+                    <p>Live data streaming directly from dynamic financial markets and banking apis, updated constantly.</p>
+                </div>
+                <div class="glass-card feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-bullseye"></i></div>
+                    <h3>True Accuracy</h3>
+                    <p>Precision calculation without hidden margins, legacy rate caching, or backend processing delays.</p>
+                </div>
+                <div class="glass-card feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-code-branch"></i></div>
+                    <h3>API Powered</h3>
+                    <p>Built synchronously upon transparent public endpoints like ExchangeRate-API mapping 160+ fiats.</p>
+                </div>
+                <div class="glass-card feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-server"></i></div>
+                    <h3>Fast Execution</h3>
+                    <p>Highly optimized frontend delivery rendering conversion speeds securely within milliseconds over HTTPS.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="section-padding" style="background: rgba(15,23,42,0.4);">
+        <div class="container">
+            <h2 class="text-center">How It <span class="gradient-text">Works</span></h2>
+            <p class="section-subtitle text-center">In just three rapid steps, securely construct your target conversion mapping.</p>
+            
+            <div class="steps-container" style="margin-top: 60px;">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h4>Enter Baseline Amount</h4>
+                    <p>Input the numerical amount representing your origin fiat funds.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h4>Select Pairing</h4>
+                    <p>Choose your target pairing internationally from the dropdown.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h4>Acquire Result</h4>
+                    <p>View accurately generated market outputs and current conversion metrics.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- API Section -->
+    <section id="api" class="section-padding">
+        <div class="container api-container">
+            <div class="api-text">
+                <h2>For <span class="gradient-text">Developers</span></h2>
+                <p>Under the hood, we leverage a transparent stateless GET pattern natively readable by browsers. Integrate similar robust functionality directly into your own SaaS stacks free of charge.</p>
+                <ul>
+                    <li><i class="fa-solid fa-check-circle"></i> Clean JSON Responses</li>
+                    <li><i class="fa-solid fa-check-circle"></i> Access to 160+ Global Currencies</li>
+                    <li><i class="fa-solid fa-check-circle"></i> No complex OAuth API Key required</li>
+                </ul>
+            </div>
+            <div class="glass-card code-block">
+<pre><code><span class="keyword">const</span> base = <span class="string">"USD"</span>;
+<span class="keyword">const</span> endpoint = <span class="string">`https://api.exchangerate-api.com/v4/latest/${base}`</span>;
+
+<span class="function">fetch</span>(endpoint)
+  .<span class="function">then</span>(res => res.<span class="function">json</span>())
+  .<span class="function">then</span>(data => {
+    <span class="keyword">const</span> rate = data.rates[<span class="string">'INR'</span>];
+    <span class="keyword">const</span> convertedAmount = <span class="var">100</span> * rate;
+    console.<span class="function">log</span>(<span class="string">`Converted: ₹${convertedAmount}`</span>);
+  })
+  .<span class="function">catch</span>(err => console.<span class="function">error</span>(err));</code></pre>
+            </div>
+        </div>
+    </section>
+
+    <!-- Use Cases & Testimonials -->
+    <section class="section-padding testimonials">
+        <div class="container">
+            <div class="text-center">
+                <h2>Built For <span class="gradient-text">Modern Demands</span></h2>
+                <p class="section-subtitle">Discover the active demographics taking heavy advantage of our accurate open-source rate engine pipeline.</p>
+            </div>
+
+            <div class="use-cases-grid" style="margin-bottom: 70px;">
+                <div class="glass-card use-case">
+                    <div class="use-case-icon">
+                        <i class="fa-solid fa-plane-departure" style="color:var(--accent-gold);"></i>
+                    </div>
+                    <div>
+                        <h4>Global Travelers</h4>
+                        <p style="color:var(--text-muted); font-size: 0.95rem; margin-top:5px;">Budget trips safely without being surprised by opaque airport agency shock fees.</p>
+                    </div>
+                </div>
+                <div class="glass-card use-case">
+                    <div class="use-case-icon" style="background: rgba(59, 130, 246, 0.1);">
+                        <i class="fa-solid fa-laptop-code" style="color:var(--accent-blue);"></i>
+                    </div>
+                    <div>
+                        <h4>Engineers</h4>
+                        <p style="color:var(--text-muted); font-size: 0.95rem; margin-top:5px;">Reliably test out external financial checkout workflows locally alongside open api logic.</p>
+                    </div>
+                </div>
+                <div class="glass-card use-case">
+                    <div class="use-case-icon" style="background: rgba(34, 197, 94, 0.1);">
+                        <i class="fa-solid fa-building" style="color:var(--accent-green);"></i>
+                    </div>
+                    <div>
+                        <h4>Businesses & B2B</h4>
+                        <p style="color:var(--text-muted); font-size: 0.95rem; margin-top:5px;">Invoice independent offshore contractors rapidly matching live currency variations.</p>
+                    </div>
+                </div>
+                <div class="glass-card use-case">
+                    <div class="use-case-icon" style="background: rgba(168, 85, 247, 0.1);">
+                        <i class="fa-solid fa-graduation-cap" style="color:#a855f7;"></i>
+                    </div>
+                    <div>
+                        <h4>International Students</h4>
+                        <p style="color:var(--text-muted); font-size: 0.95rem; margin-top:5px;">Monitor active university tuition transfer costs dynamically matching regional trends.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="test-grid">
+                <div class="glass-card test-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="test-text">"The dashboard UI aesthetics mirror the crisp standards of modern fintech products perfectly. Extremely fast API pulls make it a permanent bookmark for checking client payouts."</p>
+                    <div class="test-user">
+                        <img src="https://i.pravatar.cc/100?img=11" alt="Sarah J.">
+                        <div class="user-info">
+                            <h5>Sarah Jenkins</h5>
+                            <span>Freelance Creative Director</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="glass-card test-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="test-text">"As a frontend dev mapping ecommerce, having a clean ad-free reference portal providing live JSON conversion data is paramount. Exceedingly premium feeling."</p>
+                    <div class="test-user">
+                        <img src="https://i.pravatar.cc/100?img=33" alt="Mark T.">
+                        <div class="user-info">
+                            <h5>Mark Torres</h5>
+                            <span>Senior Software Engineer</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="container">
+        <div class="stats-wrap glass-card" style="padding: 50px 20px;">
+            <div class="stat">
+                <h2>50K+</h2>
+                <p>Monthly API Hits</p>
+            </div>
+            <div class="stat">
+                <h2>160+</h2>
+                <p>Tracked Currencies</p>
+            </div>
+            <div class="stat">
+                <h2>99.9%</h2>
+                <p>Uptime Record</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Accordion -->
+    <section class="section-padding">
+        <div class="container">
+            <h2 class="text-center">Questions & <span class="gradient-text">Support</span></h2>
+            <p class="section-subtitle text-center">Documentation on our real-time methodology.</p>
+            
+            <div class="faq-wrap">
+                <div class="faq-item active">
+                    <button class="faq-question">
+                        How precise and accurate are the generated exchange rates?
+                        <i class="fa-solid fa-chevron-down faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Rates are fetched systematically in real-time from high tier open API endpoints, matching global mid-market baseline exchange rates. They are rigorously suitable for reference, invoicing padding, and structural informational purposes but may naturally differ fractionally from your traditional retail bank's internal processing premiums.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Is this service free to access and interact with?
+                        <i class="fa-solid fa-chevron-down faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes, the converter ecosystem is 100% free and client-side. It elegantly maps reliable public endpoints like ExchangeRate-API which grant extensive open free tiers for standard currency mapping logics without aggressive limitations.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Does CurrencyX support tracking Cryptocurrency tokens?
+                        <i class="fa-solid fa-chevron-down faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Currently, we exclusively stabilize and support all major authoritative fiat currencies provided heavily by our providers. Safely integrating active real-time verified crypto-token conversion mappings is heavily considered and safely slated within our upcoming v2.0 update roadmap timeline.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section id="contact" class="section-padding" style="background: rgba(15,23,42,0.4); margin-bottom: 0;">
+        <div class="container">
+            <div class="text-center">
+                <h2>Get In <span class="gradient-text">Touch</span></h2>
+                <p class="section-subtitle">Have pressing structural questions regarding our API implementation strategy or general site feature requests?</p>
+            </div>
+            
+            <div class="glass-card contact-container">
+                <form id="contact-form">
+                    <div class="input-container">
+                        <input type="text" id="contact-name" placeholder="Your Full Name" required>
+                    </div>
+                    <div class="input-container">
+                        <input type="email" id="contact-email" placeholder="Your Professional Email" required>
+                    </div>
+                    <div class="input-container">
+                        <textarea id="contact-msg" placeholder="How can the engineering team optimally assist you?" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary" style="width: 100%;">Dispatch Message Securely</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="logo" style="font-size: 1.3rem;">
+                    <i class="fa-solid fa-earth-americas" style="color: var(--accent-green);"></i> CurrencyX
+                </div>
+                <div class="footer-links">
+                    <a href="#">Privacy Architecture</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#api">API Usage Hub</a>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2026 CurrencyX Inc. All rights securely reserved. Enterprise grade design for modern financial operations logic.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Logic Script integration -->
+    <script src="script.js"></script>
+</body>
+</html>

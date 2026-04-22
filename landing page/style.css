@@ -1,0 +1,192 @@
+:root {
+  --bg: #070816;
+  --bg-soft: #0f172a;
+  --accent1: #22ffb2;
+  --accent2: #8b5cf6;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: white;
+}
+
+/* NAV */
+.navbar {
+  position: sticky;
+  top: 0;
+  background: rgba(15,23,42,0.7);
+  backdrop-filter: blur(10px);
+  padding: 15px;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+}
+
+.nav ul {
+  display: flex;
+  list-style: none;
+}
+
+.nav li {
+  margin-left: 20px;
+}
+
+.nav a {
+  color: white;
+  text-decoration: none;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 120px 20px;
+}
+
+.glow-text {
+  background: linear-gradient(135deg, #22ffb2, #8b5cf6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* BUTTON */
+.btn {
+  display: inline-block;
+  padding: 12px 25px;
+  margin-top: 20px;
+  background: linear-gradient(135deg, #22ffb2, #8b5cf6);
+  color: black;
+  border-radius: 10px;
+  text-decoration: none;
+  border: none;
+}
+
+.dark {
+  background: black;
+  color: white;
+}
+
+/* SECTIONS */
+.section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.alt {
+  background: var(--bg-soft);
+}
+
+/* GRID */
+.grid {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+/* CARDS */
+.card {
+  padding: 20px;
+  width: 220px;
+  border-radius: 12px;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+/* INSTRUCTOR */
+.instructor {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  align-items: center;
+}
+
+/* STATS */
+.stats {
+  background: var(--bg-soft);
+}
+
+/* CTA */
+.cta {
+  background: linear-gradient(135deg, #22ffb2, #8b5cf6);
+  color: black;
+  text-align: center;
+  padding: 60px;
+}
+
+/* FAQ */
+.faq {
+  max-width: 700px;
+  margin: auto;
+  text-align: left;
+}
+
+.faq-item {
+  background: rgba(255,255,255,0.05);
+  margin: 10px 0;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.faq-item summary {
+  font-weight: bold;
+  cursor: pointer;
+  list-style: none;
+}
+
+.faq-item summary::after {
+  content: "➕";
+  float: right;
+}
+
+.faq-item[open] summary::after {
+  content: "➖";
+}
+
+/* FORM */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+  margin: auto;
+}
+
+.contact-form input,
+.contact-form textarea {
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+}
+
+/* OWNER */
+.owner-card {
+  max-width: 300px;
+  margin: auto;
+  padding: 20px;
+  border-radius: 15px;
+  background: rgba(255,255,255,0.05);
+}
+
+/* FOOTER */
+footer {
+  background: #0f172a;
+  text-align: center;
+  padding: 20px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+  .nav {
+    flex-direction: column;
+  }
+}

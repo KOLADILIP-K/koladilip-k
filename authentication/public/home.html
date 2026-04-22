@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Authentication</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="container home-container">
+        <div class="welcome-emoji">👋</div>
+        <h1 id="welcomeMessage">Welcome!</h1>
+        <p class="subtitle" id="emailDisplay">Loading...</p>
+
+        <button id="logoutBtn" class="btn btn-outline">Log Out</button>
+    </div>
+
+    <script>
+        // Authentication Guard
+        const token = localStorage.getItem('token');
+        if (!token) {
+            // Not authenticated, redirect to login
+            window.location.href = '/login';
+        } else {
+            // Fetch profile using token
+            fetch('/api/profile', {
+                headers: {
+                    'Authorization': `Bearer ${token}`
+                }
+            })
+            .then(res => res.json())
+            .then(data => {
+                if (data.success) {
+                    document.getElementById('welcomeMessage').textContent = `Welcome, ${data.user.name}!`;
+                    document.getElementById('emailDisplay').textContent = `Logged in as: ${data.user.email}`;
+                } else {
+                    throw new Error('Invalid token');
+                }
+            })
+            .catch(e => {
+                localStorage.removeItem('user');
+                localStorage.removeItem('token');
+                window.location.href = '/login';
+            });
+        }
+
+        // Handle Logout
+        document.getElementById('logoutBtn').addEventListener('click', () => {
+            localStorage.removeItem('user');
+            localStorage.removeItem('token');
+            window.location.href = '/login';
+        });
+    </script>
+</body>
+</html>

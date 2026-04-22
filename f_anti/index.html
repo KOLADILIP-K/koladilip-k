@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prompt to Product | Master Prompt Engineering</title>
+    <meta name="description" content="Turn Prompts into Real Products. The definitive course for building enterprise-level applications with AI.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- 1. Navbar -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="gradient-text">Prompt</span> to Product
+            </a>
+            <input type="checkbox" id="nav-toggle" class="nav-toggle">
+            <label for="nav-toggle" class="nav-toggle-label">
+                <span></span>
+            </label>
+            <nav class="nav-menu">
+                <a href="#features">Features</a>
+                <a href="#curriculum">Curriculum</a>
+                <a href="#pricing">Pricing</a>
+                <a href="#reviews">Reviews</a>
+                <a href="#contact" class="btn btn-primary nav-btn">Enroll Now</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Background Ambient Glows -->
+        <div class="ambient-glow glow-1"></div>
+        <div class="ambient-glow glow-2"></div>
+
+        <!-- 2. Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <div class="hero-badge">New: Fall 2026 Cohort Open</div>
+                <h1 class="hero-title">Turn Prompts into <br><span class="gradient-text">Real Products</span> 🚀</h1>
+                <p class="hero-subtitle">Stop playing with toy examples. Learn the enterprise-grade workflows to transform AI prompts into deployed, scalable applications.</p>
+                <div class="hero-ctas">
+                    <a href="#pricing" class="btn btn-primary btn-lg">Start Building</a>
+                    <a href="#curriculum" class="btn btn-secondary btn-lg">Explore Course</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="glass-card visual-card">
+                    <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80" alt="Code and AI Concept" class="hero-img">
+                </div>
+            </div>
+        </section>
+
+        <!-- 10. Stats Section (Shifted up for early trust) -->
+        <section class="stats">
+            <div class="stat-item">
+                <h3 class="stat-number">10k+</h3>
+                <p class="stat-label">Students Enrolled</p>
+            </div>
+            <div class="stat-item">
+                <h3 class="stat-number">4.9/5</h3>
+                <p class="stat-label">Average Rating</p>
+            </div>
+            <div class="stat-item">
+                <h3 class="stat-number">500+</h3>
+                <p class="stat-label">Products Launched</p>
+            </div>
+        </section>
+
+        <!-- 3. Problem Section -->
+        <section class="problem" id="problem">
+            <div class="section-header">
+                <h2>The Gap Between <span class="gradient-text">AI Toys</span> and <span class="gradient-text">Real Apps</span></h2>
+            </div>
+            <div class="grid cards-grid">
+                <div class="glass-card">
+                    <div class="card-icon">🤷‍♂️</div>
+                    <h3>Too Much Theory</h3>
+                    <p>Most courses teach you what LLMs are, but not how to integrate them into actual codebases.</p>
+                </div>
+                <div class="glass-card">
+                    <div class="card-icon">🗺️</div>
+                    <h3>No Clear Roadmap</h3>
+                    <p>You have an idea, but no idea which tools point where, or how to string together the pieces.</p>
+                </div>
+                <div class="glass-card">
+                    <div class="card-icon">🛑</div>
+                    <h3>Stuck at Prototype</h3>
+                    <p>Building a ChatGPT wrapper is easy. Scaling, deploying, and securing it is another story.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Solution Section -->
+        <section class="solution text-center">
+            <div class="container-sm">
+                <h2>The <span class="gradient-text">Ultimate Transformation</span></h2>
+                <p class="lead">Prompt to Product is the bridge. We provide the architecture, code templates, and exact prompt engineering frameworks used by top AI startups.</p>
+            </div>
+        </section>
+
+        <!-- 5. Features / Benefits -->
+        <section class="features" id="features">
+            <div class="features-split">
+                <div class="feature-text">
+                    <h2>Everything you need to <span class="gradient-text">ship faster</span></h2>
+                    <ul class="feature-list">
+                        <li>
+                            <div class="feature-icon">🧠</div>
+                            <div>
+                                <h4>Advanced Prompt Engineering</h4>
+                                <p>Master chain-of-thought, few-shot, and systematic prompting.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="feature-icon">🏗️</div>
+                            <div>
+                                <h4>Build Real Projects</h4>
+                                <p>Progress through building 3 production-ready applications.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="feature-icon">🚀</div>
+                            <div>
+                                <h4>Launch & Deploy</h4>
+                                <p>Learn Vercel, Supabase, and AWS deployment pipelines.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="feature-icon">💼</div>
+                            <div>
+                                <h4>Career Readiness</h4>
+                                <p>Portfolio building and interview prep for AI roles.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="feature-image">
+                    <div class="border-glow-wrap">
+                        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80" alt="Team Building" class="rounded-img">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. How It Works -->
+        <section class="how-it-works">
+            <div class="section-header">
+                <h2>Your Journey to <span class="gradient-text">Builder</span></h2>
+            </div>
+            <div class="steps-grid">
+                <div class="step-card glass-card">
+                    <div class="step-number">01</div>
+                    <h3>Learn</h3>
+                    <p>Absorb the high-level concepts and core paradigms of Generative AI integration.</p>
+                </div>
+                <div class="step-card glass-card">
+                    <div class="step-number">02</div>
+                    <h3>Build</h3>
+                    <p>Apply knowledge instantly by coding alongside the instructor on real-world projects.</p>
+                </div>
+                <div class="step-card glass-card">
+                    <div class="step-number">03</div>
+                    <h3>Launch</h3>
+                    <p>Deploy your application to the world and get your first real users.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. Course Curriculum -->
+        <section class="curriculum" id="curriculum">
+            <div class="section-header">
+                <h2>Course <span class="gradient-text">Curriculum</span></h2>
+            </div>
+            <div class="curriculum-list">
+                <details class="module" open>
+                    <summary>
+                        <span class="module-title">Module 1: Foundations of Prompts</span>
+                        <span class="module-icon">+</span>
+                    </summary>
+                    <div class="module-content">
+                        <p>Understanding tokenization, system prompts, structuring context, and achieving deterministic outputs.</p>
+                    </div>
+                </details>
+                <details class="module">
+                    <summary>
+                        <span class="module-title">Module 2: The AI Tech Stack</span>
+                        <span class="module-icon">+</span>
+                    </summary>
+                    <div class="module-content">
+                        <p>Setting up Next.js, API routes, streaming responses, and integrating OpenAI/Anthropic SDKs.</p>
+                    </div>
+                </details>
+                <details class="module">
+                    <summary>
+                        <span class="module-title">Module 3: Retrieval-Augmented Generation (RAG)</span>
+                        <span class="module-icon">+</span>
+                    </summary>
+                    <div class="module-content">
+                        <p>Vector databases, embeddings, chunking strategies, and building a document QA bot.</p>
+                    </div>
+                </details>
+                <details class="module">
+                    <summary>
+                        <span class="module-title">Module 4: Deployment & Scaling</span>
+                        <span class="module-icon">+</span>
+                    </summary>
+                    <div class="module-content">
+                        <p>Rate limiting, edge functions, caching, and deploying a scalable architecture.</p>
+                    </div>
+                </details>
+            </div>
+        </section>
+
+        <!-- 8. Instructor Section -->
+        <section class="instructor">
+            <div class="glass-card instructor-card">
+                <div class="instructor-image-container">
+                    <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=400&q=80" alt="Instructor Profile" class="instructor-img">
+                </div>
+                <div class="instructor-info">
+                    <h3 class="gradient-text">Alex Rivera</h3>
+                    <p class="instructor-title">Senior AI Engineer & Tech Lead</p>
+                    <p class="instructor-bio">Previously built AI infrastructure at top unicorns. Alex has helped thousands of developers transition from traditional web dev to AI full-stack engineering over the last 3 years.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 9. Testimonials -->
+        <section class="testimonials" id="reviews">
+            <div class="section-header">
+                <h2>Wall of <span class="gradient-text">Love</span></h2>
+            </div>
+            <div class="grid testimonials-grid">
+                <div class="glass-card testimonial">
+                    <p class="review-text">"The RAG module alone was worth 10x the price of admission. Highly recommended for any dev wanting to pivot to AI."</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar color-1">S</div>
+                        <div>
+                            <h4>Sarah Jenkins</h4>
+                            <p>Full-Stack Developer</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="glass-card testimonial">
+                    <p class="review-text">"I launched my first SaaS product exactly 14 days after starting this course. The deployment templates are a lifesaver."</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar color-2">M</div>
+                        <div>
+                            <h4>Marcus Torres</h4>
+                            <p>Solo Founder</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="glass-card testimonial">
+                    <p class="review-text">"Alex explains complex AI architectures so simply. Bye bye tutorial hell, hello actual engineering."</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar color-3">E</div>
+                        <div>
+                            <h4>Elena Rostova</h4>
+                            <p>Software Engineer</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 11. Pricing Section -->
+        <section class="pricing" id="pricing">
+            <div class="section-header">
+                <h2>Simple, <span class="gradient-text">Transparent Pricing</span></h2>
+            </div>
+            <div class="pricing-card glass-card border-glow">
+                <div class="pricing-header">
+                    <h3>Full Lifetime Access</h3>
+                    <div class="price">
+                        <span class="currency">₹</span>
+                        <span class="amount">999</span>
+                    </div>
+                    <p class="pricing-subtitle">One-time payment for complete access</p>
+                </div>
+                <div class="pricing-features">
+                    <ul>
+                        <li><span class="check">✓</span> All 4 Core Modules</li>
+                        <li><span class="check">✓</span> 3 Production-ready Templates</li>
+                        <li><span class="check">✓</span> Exclusive Discord Community</li>
+                        <li><span class="check">✓</span> Lifetime Updates</li>
+                    </ul>
+                </div>
+                <a href="#" class="btn btn-primary btn-block">Enroll Now</a>
+            </div>
+        </section>
+
+        <!-- 12. Guarantee Section -->
+        <section class="guarantee text-center">
+            <div class="glass-card guarantee-card container-sm">
+                <h2>🛡️ 14-Day Money-Back Guarantee</h2>
+                <p>If you don't feel like you can build and launch an AI product within 14 days, email us and we'll instantly refund your money. No questions asked.</p>
+            </div>
+        </section>
+
+        <!-- 13. FAQ Section -->
+        <section class="faq">
+            <div class="section-header">
+                <h2>Frequently Asked <span class="gradient-text">Questions</span></h2>
+            </div>
+            <div class="faq-list">
+                <details class="faq-item">
+                    <summary>Do I need prior coding experience?</summary>
+                    <p>Yes, basic knowledge of JavaScript/TypeScript and React is highly recommended to get the most out of this course.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>Is this updated for the latest model APIs?</summary>
+                    <p>Absolutely. We continuously update the curriculum to reflect shifts in OpenAI, Anthropic, and open-source models.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>How long do I have access to the materials?</summary>
+                    <p>You get lifetime access to all current and future updates for the course curriculum.</p>
+                </details>
+            </div>
+        </section>
+
+        <!-- 14. Contact Section -->
+        <section class="contact" id="contact">
+            <div class="contact-layout">
+                <div class="contact-info">
+                    <h2>Let's build <br><span class="gradient-text">something great.</span></h2>
+                    <p class="lead">Have questions before enrolling? Drop us a line.</p>
+                    
+                    <!-- 15. Owner / Instructor Contact Profile -->
+                    <div class="instructor-contact glass-card">
+                        <div class="contact-avatar">
+                            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=100&q=80" alt="Alex Rivera" class="mini-avatar">
+                        </div>
+                        <div class="contact-details">
+                            <h4>Alex Rivera</h4>
+                            <p>alex@prompttoproduct.dev</p>
+                            <p>+1 (555) 019-2847</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-container">
+                    <form class="glass-card contact-form">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" placeholder="john@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" rows="4" placeholder="How can we help?" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 16. Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <span class="gradient-text">Prompt</span> to Product
+                </a>
+                <p class="copyright">&copy; 2026 Prompt to Product. All rights reserved.</p>
+            </div>
+            <div class="footer-links">
+                <a href="#">Terms</a>
+                <a href="#">Privacy</a>
+                <a href="#">Twitter</a>
+                <a href="#">GitHub</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

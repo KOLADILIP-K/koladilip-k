@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "Virat Kohli",
+    "age": 34,
+    "totalScore": 12500
+  },
+  {
+    "id": 2,
+    "name": "Karthikeyan",
+    "age": 21,
+    "totalScore": 2500
+  },
+  {
+    "id": 3,
+    "name": "MS Dhoni",
+    "age": 42,
+    "totalScore": 10773
+  },
+  {
+    "id": 4,
+    "name": "Suryakumar Yadav",
+    "age": 33,
+    "totalScore": 5500
+  },
+  {
+    "id": 5,
+    "name": "Hardik Pandya",
+    "age": 30,
+    "totalScore": 3500
+  },
+  {
+    "id": 6,
+    "name": "KL Rahul",
+    "age": 31,
+    "totalScore": 7200
+  },
+  {
+    "id": 7,
+    "name": "Jasprit Bumrah",
+    "age": 30,
+    "totalScore": 120
+  }
+]
